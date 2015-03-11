@@ -6,4 +6,4 @@ If you're new to PSICAT or want to learn something new, these [video tutorials](
 
 If you're still having trouble, think you've found a bug, or have other questions/comments, please use the [feedback form](https://docs.google.com/forms/d/1Jn--CnpLSXFeiW3DrULAw25r8IYHF0zshimBx4Utm6c).
 
-![PSICAT screenshot](www.beerolf.com/img/psicat.gif)
+![PSICAT screenshot](http://www.beerolf.com/img/psicat.gif)
