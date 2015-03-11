@@ -1,3 +1,5 @@
+### Welcome to the PSICAT wiki!
+
 PSICAT is a desktop application intended for use in Initial Core Description (ICD). Your description data can be exported in a variety of forms: as tabular data, diagrams in common vector (PDF, SVG) and raster formats (BMP, JPG, PNG), or as a stratigraphic column diagram comprising a user-defined set of core sections.
 
 PSICAT is available for Windows and Macintosh. See the [Releases](https://github.com/laccore/coretools/releases) page to download.
