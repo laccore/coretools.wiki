@@ -5,3 +5,5 @@ PSICAT is a desktop application intended for use in Initial Core Description (IC
 If you're new to PSICAT or want to learn something new, these [video tutorials](https://www.youtube.com/playlist?list=PLLHxfH9IrTIMit13zSZs91_IJBMfNEUYi) should get you up and describing your cores.
 
 If you're still having trouble, think you've found a bug, or have other questions/comments, please use the [feedback form](https://docs.google.com/forms/d/1Jn--CnpLSXFeiW3DrULAw25r8IYHF0zshimBx4Utm6c).
+
+![PSICAT screenshot](www.beerolf.com/img/psicat.gif)
