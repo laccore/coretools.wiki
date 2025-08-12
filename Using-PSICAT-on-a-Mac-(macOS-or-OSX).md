@@ -15,7 +15,11 @@ To resolve this problem, right-click on the application icon and choose "Open" i
 ![](https://github.com/laccore/coretools/blob/master/wiki/gatekeeper_open.png)
 ![](https://github.com/laccore/coretools/blob/master/wiki/gatekeeper_open_catalina.png)
 
-Choose "Open" and the application should launch. You shouldn't see this message on future launches.
+Choose "Open" and the application should launch. Going forward, you should be able to launch PSICAT normally (clicking in the Dock, or double-clicking in the Finder).
+
+### Launching PSICAT and SchemeEditor in macOS 15 "Sequoia"
+As of macOS 15 "Sequoia", the above workaround no longer works. The only solution we're currently aware of requires use of the command-line (Terminal). Please [contact the CSD Facility](https://cse.umn.edu/csd/about-us) and we can arrange a meeting to walk through the process.
+
 
 ### Creating a New Project
 
@@ -34,12 +38,3 @@ To work around this issue, create your project as normal without selecting defau
 6. You should now see your selected lithology and symbol scheme in the list.
 7. Click OK to close the Edit Project Schemes dialog.
 8. With default schemes in place, you can continue work on your project as usual.
-
-
-## Java Issues
-PSICAT and SchemeEditor depend on version 6 of the Java runtime. This version of Java was included in macOS/OSX until version 10.15 (Catalina), when it was removed.  When you try to launch PSICAT or SchemeEditor in Catalina, you'll likely see the following:
-
-![](https://github.com/laccore/coretools/blob/master/wiki/catalina_java6.png)
-
-Clicking "More Info..." will take you to a page where an installer can be downloaded. **However**, this installer cannot run on Catalina! Please [contact CSDCO](https://csdco.umn.edu/forms/contact-csdco) and we'll provide an installer that will run under Catalina.
-
