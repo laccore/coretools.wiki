@@ -17,8 +17,8 @@ To resolve this problem, right-click on the application icon and choose "Open" i
 
 Choose "Open" and the application should launch. Going forward, you should be able to launch PSICAT normally (clicking in the Dock, or double-clicking in the Finder).
 
-### Launching PSICAT and SchemeEditor in macOS 15 "Sequoia"
-As of macOS 15 "Sequoia", the above workaround no longer works. The only solution we're currently aware of requires use of the command-line (Terminal). Please [contact the CSD Facility](https://cse.umn.edu/csd/about-us) and we can arrange a meeting to walk through the process.
+### Launching PSICAT and SchemeEditor in macOS Sequoia, Tahoe and later
+Since macOS 15 "Sequoia", the above workaround no longer works. As of PSICAT 1.2.7, use the workaround described in [this short video](https://www.youtube.com/shorts/scdAMJDGJvA). This only needs to be done once. After that, PSICAT will launch normally (clicking in the Dock, or double-clicking in the Finder).
 
 
 ### Creating a New Project
